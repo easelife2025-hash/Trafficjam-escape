@@ -1,0 +1,6 @@
+{
+  "name": "Traffic Jam",
+  "description": "A sunlit 2D sliding-block traffic puzzle game built with Phaser 3, TypeScript, and Vite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
